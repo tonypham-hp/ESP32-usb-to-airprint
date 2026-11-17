@@ -125,5 +125,5 @@ The printer and scanner protocols follow [Gutenprint](https://gimp-print.sourcef
 
 
 
-## WEB ##
+## WEB _ SETUP ##
 [WEB ESP32 USB sang AirPrint]( https://arm64x.github.io/esp32-usb-to-airprint/?fbclid=IwY2xjawVXw4JleHRuA2FlbQIxMABwZG9mBWJyaWQRMW5NUDVwTFV1NzJCV3EwWEpzcnRjBmFwcF9pZBAyMjIwMzkxNzg4MjAwODkyAAEf58Ng1S0XowEhPOJ2-qmbqLsi-DTgBgkOGUa0nC4puEd-5410iPeu292gjKI_aem_U18vG4IPfvQXgA4xebp-lQ )
