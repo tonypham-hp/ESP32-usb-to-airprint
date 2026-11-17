@@ -34,6 +34,7 @@
 #include "status_led.h"
 #include "usb_printer.h"
 #include "wifi.h"
+#include "esp_log.h"
 
 static const char *TAG = "main";
 
